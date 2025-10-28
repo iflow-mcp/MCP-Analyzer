@@ -1,8 +1,8 @@
 {
-    "name": "mcp-log-debug",
+    "name": "@iflow-mcp/mcp-log-debug",
     "version": "0.1.0",
     "description": "A Model Context Protocol server to retrieve MCP logs for debugging",
-    "private": true,
+
     "type": "module",
     "bin": {
         "mcp-server": "./build/index.js"
